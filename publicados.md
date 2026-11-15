@@ -17,3 +17,6 @@ Una línea por publicación programada. La tarea semanal la consulta para no rep
 | 2026-11-09 10:10 | Cerca de ti | Buscador de cobertura de la web (estilo manchego; imagen con captura de la web en el móvil) | ¿Llega la fibra a tu calle? | imagenes/2026-11-07-fibra-tu-calle.png |
 | 2026-11-11 12:10 | Para tu empresa | Telefonía IP y centralita en la nube para empresas (polígonos, agroalimentario) | La centralita de tu empresa, ahora en la nube. | imagenes/2026-11-11-centralita-nube.png |
 | 2026-11-13 10:10 | Para tu alojamiento | EyStay: accesos sin llaves y check-in, con wifi, TV y domótica en un solo soporte | Check-in sin llaves para tu alojamiento. | imagenes/2026-11-13-checkin-sin-llaves.png |
+| 2026-11-16 10:10 | Para tu casa | Promo otoño móvil ilimitado 9,90 € (2.ª vez, enfoque segunda línea y chavales) | Una línea más para casa, por 9,90 €. | imagenes/2026-11-16-promo-movil-segunda-linea.png |
+| 2026-11-18 12:10 | Para tu empresa | Ciberseguridad para empresas: red, VPN, soporte y auditoría IT, con estudio gratuito | Que un clic no pare tu empresa. | imagenes/2026-11-18-ciberseguridad-empresa.png |
+| 2026-11-20 10:10 | Cerca de ti | Equipo cercano (Albacete, Fuentealbilla, Ledaña), red propia en Ledaña y lista de pueblos con cobertura | Personas que responden, aquí al lado. | imagenes/2026-11-20-equipo-cercano.png |
